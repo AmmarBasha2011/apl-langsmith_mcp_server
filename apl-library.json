@@ -1,0 +1,20 @@
+{
+  "name": "langsmith_mcp_server",
+  "package": "langsmith-mcp-server",
+  "version": "1.0.0",
+  "title": "مكتبة langsmith_mcp_server للغة APL",
+  "description": "مكتبة langsmith_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة langsmith_mcp_server.",
+  "entry": "langsmith_mcp_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langsmith-mcp-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langsmith_mcp_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langsmith_mcp_server"
+}
